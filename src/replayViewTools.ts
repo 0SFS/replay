@@ -1,4 +1,4 @@
-import "@foss-earth/ui/styles.css";
+import "@g-ai/3d-ui/styles.css";
 import { applyRendererChoice, RASTER_BASE_MAP_SOURCES, setMapSourcePreference, setTerrainSourcePreference, TERRAIN_SOURCES, type BabylonRuntime } from "foss-earth/runtime";
 import type { getAppSettings } from "foss-earth/settings";
 import { clearMapCache, connectMapDetailRuntime, createMapDetailController, createMapSourcePanel, createRendererPanel, inspectMapCache, type PositionSeaLevelPort } from "foss-earth/shell";

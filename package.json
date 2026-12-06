@@ -96,7 +96,8 @@
     "@babylonjs/core": "8.56.2",
     "@babylonjs/loaders": "8.56.2",
     "@foss-earth/renderer": "0.1.0",
-    "@foss-earth/ui": "0.1.0",
+    "@g-ai/3d-ui": "0.1.0",
+    "@g-ai/ui": "0.1.0",
     "foss-earth": "0.1.0",
     "react": "19.2.6",
     "react-dom": "19.2.6"
@@ -120,7 +121,10 @@
     "@foss-earth/renderer": {
       "optional": true
     },
-    "@foss-earth/ui": {
+    "@g-ai/3d-ui": {
+      "optional": true
+    },
+    "@g-ai/ui": {
       "optional": true
     },
     "foss-earth": {

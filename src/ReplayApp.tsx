@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ChangeEvent } from "react";
-import { AdoptedElement, WindowOverlay, type WindowOverlayHandle } from "@foss-earth/ui/react";
-import { browserOverlayGeometry, browserOverlayLayout } from "@foss-earth/ui/browser";
+import { AdoptedElement } from "@g-ai/ui/react";
+import { WindowOverlay, type WindowOverlayHandle } from "@g-ai/3d-ui/react";
+import { browserOverlayGeometry, browserOverlayLayout } from "@g-ai/3d-ui/browser";
 import { ProfileChart, type ProfileSeries } from "./ProfileChart.tsx";
 import { liveAtcStartMs, SOUND_RATES, soundTimeAt, timelineTimeOf, transcriptLineAt, type RadioState, type RadioTrack } from "./radioPlayer.ts";
 import { REPLAY_RATES, type ReplayClockState } from "./replayClock.ts";

@@ -1,14 +1,14 @@
-import "@foss-earth/ui/theme.css";
-import "@foss-earth/ui/windowing.css";
+import "@g-ai/3d-ui/theme.css";
+import "@g-ai/3d-ui/windowing.css";
 import "foss-earth/overview-map.css";
 import "./replay.css";
 import { createRoot } from "react-dom/client";
-import { browserReportDownloads, createTestFeedbackPanel } from "@foss-earth/ui/browser";
-import { reportSecrets } from "@foss-earth/ui/diagnostics";
+import { browserReportDownloads, createTestFeedbackPanel } from "@g-ai/3d-ui/browser";
+import { reportSecrets } from "@g-ai/3d-ui/diagnostics";
 import { createOverviewMap, type OverviewMapHandle } from "foss-earth/shell";
 import { RASTER_BASE_MAP_SOURCES } from "foss-earth/runtime";
 import { getAppSettings } from "foss-earth/settings";
-import type { WindowOverlayHandle } from "@foss-earth/ui/react";
+import type { WindowOverlayHandle } from "@g-ai/3d-ui/react";
 import { ReplayApp } from "./ReplayApp.tsx";
 import { createReplayController, readReplayAddress, replayAddressSearch } from "./replayController.ts";
 import type { ReplayHost } from "./replayHost.ts";
@@ -85,7 +85,7 @@ export async function createReplayApp(container: HTMLElement, options: ReplayApp
     },
   });
   // FOSS Earth's shared sheet styles its controls; an ordinary visit has no use for it.
-  if (testFeedback) void import("@foss-earth/ui/styles.css");
+  if (testFeedback) void import("@g-ai/3d-ui/styles.css");
   const root = createRoot(overlay);
   const overlayApi: { current: WindowOverlayHandle<TabId> | null } = { current: null };
   let mapElement: HTMLElement | null = null;
